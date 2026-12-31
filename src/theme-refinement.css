@@ -1,0 +1,157 @@
+:root {
+  color-scheme: dark;
+  --apt-bg: #211B32;
+  --apt-bg-secondary: #282039;
+  --apt-card: #302644;
+  --apt-elevated: #493766;
+  --apt-accent: #9670E8;
+  --apt-accent-light: #B69AF5;
+  --apt-lavender: #D9C8FF;
+  --apt-text: #F7F3FF;
+  --apt-text-muted: #B9ADC9;
+  --apt-border: #514365;
+  color: var(--apt-text);
+  background: var(--apt-bg);
+}
+
+body { background: var(--apt-bg); color: var(--apt-text); }
+.site-shell {
+  background:
+    radial-gradient(ellipse at 72% 21%, rgba(150,112,232,.2), transparent 38%),
+    radial-gradient(ellipse at 12% 69%, rgba(90,67,130,.14), transparent 40%),
+    var(--apt-bg);
+}
+.site-header { background: rgba(40,32,57,.78); border-bottom-color: rgba(217,200,255,.13); }
+.main-nav { color: var(--apt-text-muted); }
+.main-nav a:hover,.login-link:hover,.footer-links a:hover { color: var(--apt-lavender); }
+.login-link { color: #D7CEE4; }
+.button {
+  background: linear-gradient(115deg, #A985F1 0%, var(--apt-accent) 52%, #7658C1 100%);
+  box-shadow: 0 8px 24px rgba(97,69,159,.25), inset 0 1px rgba(255,255,255,.25);
+}
+.button:hover { box-shadow: 0 11px 27px rgba(150,112,232,.28), inset 0 1px rgba(255,255,255,.28); }
+.button-outline { background: rgba(73,55,102,.42); border-color: rgba(217,200,255,.22); color: var(--apt-text); }
+.button-outline:hover { border-color: var(--apt-accent-light); box-shadow: 0 0 20px rgba(150,112,232,.16); }
+.hero h1,.intro-content h2 { color: var(--apt-text); }
+.hero h1 span { background-image: linear-gradient(95deg, #F0E9FF 0%, #C2A8FF 54%, #9670E8 100%); }
+.hero-description,.intro-content p,.value-heading>p { color: var(--apt-text-muted); }
+.hero-proof,.scroll-cue { color: #C0B5CF; }
+.visual-glow { background: radial-gradient(circle,rgba(150,112,232,.34),rgba(73,55,102,.18) 42%,transparent 71%); }
+.tower { background: linear-gradient(110deg,rgba(73,55,102,.92),rgba(48,38,68,.97) 48%,rgba(81,64,112,.88)); }
+.tower-main { background: linear-gradient(100deg,#493766,#3A2E50 52%,#594477); }
+.tower-floor span { background: linear-gradient(150deg,rgba(217,200,255,.43),rgba(150,112,232,.24) 60%,rgba(73,55,102,.7)); }
+.intro-section,.value-section { border-top-color: rgba(217,200,255,.15); }
+.intro-content h2 span { color: var(--apt-accent-light); }
+.value-list,.value-list article { border-color: rgba(217,200,255,.14); }
+.value-list p { color: var(--apt-text-muted); }
+.site-footer { border-top-color: rgba(217,200,255,.15); color: var(--apt-text-muted); }
+.footer-links { color: #D0C5DF; }
+.footer-copy { color: #A99DBA; }
+
+.preview-page,.auth-page {
+  background:
+    radial-gradient(ellipse at 50% 35%, rgba(150,112,232,.24), transparent 49%),
+    radial-gradient(ellipse at 8% 92%, rgba(73,55,102,.24), transparent 42%),
+    var(--apt-bg);
+}
+.preview-panel,.auth-card {
+  background: linear-gradient(145deg, rgba(73,55,102,.62), rgba(48,38,68,.94) 65%);
+  border-color: rgba(217,200,255,.2);
+  box-shadow: 0 25px 72px rgba(16,11,26,.24), inset 0 1px rgba(255,255,255,.06);
+}
+.preview-panel p,.auth-subtitle { color: var(--apt-text-muted); }
+.auth-back { color: #D1C7DF; }
+.role-option { background: rgba(73,55,102,.45); border-color: rgba(217,200,255,.18); }
+.role-option:hover { background: rgba(90,69,126,.68); border-color: rgba(182,154,245,.58); }
+.role-option-copy strong { color: var(--apt-text); }
+.role-option-copy small { color: #C0B5CF; }
+.auth-tabs { background: rgba(33,27,50,.7); border-color: rgba(217,200,255,.13); }
+.auth-tabs button { color: #C0B5CF; }
+.auth-tabs button.active { background: rgba(150,112,232,.27); color: var(--apt-text); box-shadow: inset 0 0 0 1px rgba(182,154,245,.26); }
+.auth-form label { color: #E5DCEF; }
+.auth-form input { background: #282039; border-color: var(--apt-border); color: var(--apt-text); }
+.auth-form input::placeholder { color: #B9ADC9; opacity: .82; }
+.auth-form input:focus { border-color: var(--apt-accent-light); box-shadow: 0 0 0 3px rgba(150,112,232,.2); }
+.show-password { color: #D1C5E1; }
+.auth-footnote,.auth-security-note { color: var(--apt-text-muted); }
+
+.resident-shell { background: var(--apt-bg); color: var(--apt-text); }
+.resident-sidebar { background: linear-gradient(180deg,#302644 0%,#282039 58%,#25203A 100%); border-right-color: var(--apt-border); }
+.resident-society,.resident-help { background: rgba(73,55,102,.56); border-color: rgba(217,200,255,.15); }
+.resident-society strong,.resident-profile strong { color: var(--apt-text); }
+.resident-society small,.resident-help small,.resident-signout { color: var(--apt-text-muted); }
+.resident-nav-label { color: #C3B7D1; }
+.resident-nav-item { color: #D0C5DF; }
+.resident-nav-item.active { color: var(--apt-lavender); background: linear-gradient(90deg,rgba(150,112,232,.28),rgba(150,112,232,.11)); box-shadow: inset 2px 0 var(--apt-accent-light); }
+.resident-nav-item.planned { color: #B9ADC9; }
+.planned-dot { background: #B69AF5; }
+.resident-topbar { background: rgba(40,32,57,.92); border-bottom-color: var(--apt-border); }
+.portal-kicker,.resident-date { color: #D0C5DF; }
+.resident-topbar p,.resident-profile small { color: var(--apt-text-muted); }
+.resident-icon-button { color: #D9C8FF; border-color: rgba(217,200,255,.22); background: rgba(73,55,102,.56); }
+.resident-content { color: var(--apt-text); }
+.resident-welcome h1,.summary-value,.visitor-name { color: var(--apt-text); }
+.resident-welcome p { color: var(--apt-text-muted); }
+.resident-primary-action { color: var(--apt-text); background: linear-gradient(110deg,rgba(150,112,232,.48),rgba(118,88,193,.45)); border-color: rgba(217,200,255,.3); }
+.resident-primary-action:hover { background: linear-gradient(110deg,rgba(166,132,239,.58),rgba(132,100,207,.54)); }
+.resident-summary,.resident-panel,.resident-quick-actions {
+  background: linear-gradient(145deg,rgba(73,55,102,.88),rgba(48,38,68,.98));
+  border-color: rgba(217,200,255,.17);
+  box-shadow: 0 8px 22px rgba(22,16,34,.14), inset 0 1px rgba(255,255,255,.035);
+}
+.maintenance-summary { background: radial-gradient(ellipse at 83% 12%,rgba(182,154,245,.18),transparent 43%),linear-gradient(145deg,#493766,#302644 78%); }
+.summary-icon,.complaint-icon,.ai-spark,.quick-action-grid>a>span { background: rgba(182,154,245,.2); border-color: rgba(217,200,255,.26); color: var(--apt-lavender); }
+.summary-status { color: #F1D69D; }
+.summary-label,.summary-label-inline,.visitor-relation,.summary-foot { color: #D1C7DF; }
+.summary-foot a,.summary-link,.panel-heading>a,.panel-bottom-link,.resident-ai-card>a { color: var(--apt-lavender); }
+.mini-progress { background: #5C4B72; }
+.mini-progress i { background: linear-gradient(90deg,var(--apt-accent),var(--apt-accent-light)); }
+.visitor-pass { color: #E1D8EC; background: rgba(40,32,57,.65); border-color: rgba(217,200,255,.19); }
+.announcement-row,.upcoming-item,.panel-bottom-link { border-color: rgba(217,200,255,.14); }
+.announcement-mark { background: rgba(73,55,102,.65); border-color: rgba(217,200,255,.18); color: #E0D4F1; }
+.announcement-mark.pinned { background: rgba(177,134,56,.15); color: #F2D592; }
+.announcement-meta,.upcoming-type { color: #D0C5DF; }
+.announcement-meta time { color: #C0B5CF; }
+.announcement-copy h3,.complaint-update h3,.upcoming-copy h3 { color: var(--apt-text); }
+.announcement-copy p,.complaint-update p,.upcoming-copy p { color: #D0C5DF; }
+.announcement-arrow { color: #C7B7DF; }
+.status-chip { color: var(--apt-lavender); background: rgba(150,112,232,.22); }
+.complaint-update { background: rgba(73,55,102,.55); border-color: rgba(217,200,255,.16); }
+.complaint-id { color: #D9C8FF; }
+.complaint-id span { color: #C0B5CF; }
+.timeline-line { background: #78688D; }
+.timeline-step { background: #302644; border-color: #B9ADC9; }
+.timeline-step.current { background: #493766; border-color: var(--apt-lavender); }
+.timeline-labels { color: #C0B5CF; }
+.timeline-labels span:nth-child(2) { color: var(--apt-lavender); }
+.event-datebox { background: rgba(150,112,232,.2); border-color: rgba(217,200,255,.27); color: var(--apt-lavender); }
+.event-datebox small { color: #E0D4F1; }
+.resident-ai-card { background: radial-gradient(ellipse at 100% 0,rgba(182,154,245,.25),transparent 54%),linear-gradient(145deg,#493766,#302644 72%); border-color: rgba(217,200,255,.24); }
+.ai-card-head>div>span { color: var(--apt-lavender); }
+.resident-ai-card>p { color: #E1D8EC; }
+.quick-action-grid>a { background: rgba(73,55,102,.5); border-color: rgba(217,200,255,.15); color: #E1D8EC; }
+.quick-action-grid>a:hover { background: rgba(150,112,232,.25); border-color: rgba(217,200,255,.38); color: var(--apt-text); }
+.resident-page-footer { color: #C0B5CF; }
+.quick-action-grid small { font-size: 9px; white-space: normal; line-height: 1.25; }
+
+/* Keep small metadata legible without changing the dashboard layout. */
+.resident-society small,.resident-nav-label,.resident-help small,.resident-signout,
+.resident-topbar p,.resident-profile small,.portal-kicker,.demo-pill,.resident-date,
+.resident-summary .summary-label,.summary-status,.summary-foot,.summary-foot a,
+.summary-link,.summary-value small,.summary-label-inline,.visitor-pass,
+.visitor-relation,.panel-eyebrow,.panel-heading>a,.announcement-meta,
+.announcement-copy p,.pin-label,.announcement-arrow,.panel-bottom-link,
+.status-chip,.complaint-id,.complaint-update p,.timeline-labels,.upcoming-type,
+.upcoming-copy p,.resident-ai-card>p,.resident-ai-card>a,.quick-action-grid small,
+.resident-page-footer { font-size: max(9px, .72em); }
+
+@media (max-width: 760px) {
+  .site-header { background: rgba(40,32,57,.96); border-bottom-color: rgba(217,200,255,.16); }
+  .main-nav { background: rgba(40,32,57,.98); border-bottom-color: var(--apt-border); }
+  .menu-toggle { color: var(--apt-text); border-color: rgba(217,200,255,.27); background: rgba(73,55,102,.45); }
+}
+@media (max-width: 680px) {
+  .resident-sidebar { background: rgba(40,32,57,.98); border-bottom-color: var(--apt-border); }
+  .resident-nav-item { color: #D0C5DF; }
+  .resident-nav-item.active { color: var(--apt-lavender); background: rgba(150,112,232,.25); }
+}
